@@ -1,6 +1,4 @@
-The default `master` branch of this project is alloted to `dev`. So while issuing `firebase init` the `spacetime-education-dev` project was linked to this project.
-
-Further more, two more branches are created, `staging` and `prod` to which tested code will be updated.
+There are three main branches created `master`, `staging` and `production`. The default `master` branch of this project is alloted to development. So while issuing `firebase init` the `spacetime-education-dev` project was linked to this project.
 
 Two seperate projects are created under the firebase account, called `spacetime-education-staging` and `spacetime-education` which are meant for staging and production uses.
 
