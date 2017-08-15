@@ -1,5 +1,7 @@
 It is simple to deploy to any project under your firebase account.
 
-For example you can checkout the staging branch, and `deploy` with a `-f` flag that ignores the `firebase.json` file and pushes to another project.
+Add a new project under an alias like `staging` or `production` using the command `firebase use --add`.
 
-`firebase deploy -f spacetime-education-staging`
+After creating aliases, you can switch to any alias using the command `firebase use staging` or `firebase use production`.
+
+After doing that, checkout the respective branch and deploy to that app using `firebase deploy`
